@@ -1,3 +1,5 @@
+//git checking 
+
 import Home from "./pages/Home";
 import Support from "./pages/Support";
 import { Routes, Route, BrowserRouter } from "react-router-dom";
